@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Qahvahona — eng yaxshi kofe tajribasi. Yangi qovurilgan kofe donalari, hunarmand ichimliklar va issiq muhit.">
+    <title>Qahvahona — Kofe San'ati</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-inner">
+            <div class="coffee-cup">
+                <div class="steam steam-1"></div>
+                <div class="steam steam-2"></div>
+                <div class="steam steam-3"></div>
+                <div class="cup-body">☕</div>
+            </div>
+            <p class="preloader-text">Qahva tayyorlanmoqda...</p>
+        </div>
+    </div>
+
+    <!-- Cursor Glow -->
+    <div id="cursor-glow" class="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon">☕</span>
+                <span class="logo-text">Qahvahona</span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-link active" data-section="hero">Bosh sahifa</a>
+                <a href="#about" class="nav-link" data-section="about">Biz haqimizda</a>
+                <a href="#menu" class="nav-link" data-section="menu">Menyu</a>
+                <a href="#gallery" class="nav-link" data-section="gallery">Galereya</a>
+                <a href="#contact" class="nav-link" data-section="contact">Aloqa</a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menyuni ochish">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-overlay" id="mobile-overlay">
+        <div class="mobile-menu">
+            <a href="#hero" class="mobile-link">Bosh sahifa</a>
+            <a href="#about" class="mobile-link">Biz haqimizda</a>
+            <a href="#menu" class="mobile-link">Menyu</a>
+            <a href="#gallery" class="mobile-link">Galereya</a>
+            <a href="#contact" class="mobile-link">Aloqa</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1920&q=80" alt="Kofe" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-particles" id="hero-particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-up">
+                <span class="badge-line"></span>
+                <span>2024-yildan beri</span>
+                <span class="badge-line"></span>
+            </div>
+            <h1 class="hero-title reveal-up">
+                <span class="title-line">Kofe</span>
+                <span class="title-line title-accent">San'ati</span>
+            </h1>
+            <p class="hero-subtitle reveal-up">
+                Har bir tomchi — his, har bir piyola — tarix. <br>
+                Dunyodagi eng sara donalardan tayyorlangan qahva.
+            </p>
+            <div class="hero-actions reveal-up">
+                <a href="#menu" class="btn btn-primary">
+                    <span>Menyuni ko'rish</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#about" class="btn btn-ghost">Biz haqimizda</a>
+            </div>
+            <div class="hero-stats reveal-up">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="15">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Kofe turlari</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="5000">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Baxtli mijozlar</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="8">0</span>
+                    <span class="stat-label">Yillik tajriba</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Pastga suring</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="about-img-main reveal-left">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80" alt="Kofe tayyorlash" loading="lazy">
+                        <div class="img-accent"></div>
+                    </div>
+                    <div class="about-img-secondary reveal-left" style="--delay: 0.2s">
+                        <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=600&q=80" alt="Kofe donalari" loading="lazy">
+                    </div>
+                    <div class="about-experience-badge reveal-scale">
+                        <span class="exp-number">8</span>
+                        <span class="exp-text">yillik<br>tajriba</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <div class="section-tag reveal-up">
+                        <span class="tag-dot"></span>
+                        Biz haqimizda
+                    </div>
+                    <h2 class="section-title reveal-up">
+                        Qahva — bu shunchaki <br>
+                        <span class="text-accent">ichimlik emas</span>
+                    </h2>
+                    <p class="about-text reveal-up">
+                        Qahvahona 2024-yilda Toshkent shahrida tashkil etilgan. Biz dunyoning turli burchaklaridan — 
+                        Kolumbiya, Efiopiya, Braziliya va Indoneziyadan eng sifatli kofe donalarini tanlab, 
+                        o'z qo'llarimiz bilan qovuramiz.
+                    </p>
+                    <p class="about-text reveal-up">
+                        Bizning maqsad — har bir piyolada mukammallikka erishish. Har bir barista — o'z sohasining ustasi, 
+                        har bir retsept — yillar davomida sinovdan o'tgan san'at asari.
+                    </p>
+                    <div class="about-features reveal-up">
+                        <div class="feature-item">
+                            <div class="feature-icon">🌱</div>
+                            <div>
+                                <h4>Tabiiy donalar</h4>
+                                <p>100% organik, yangi qovurilgan</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">👨‍🍳</div>
+                            <div>
+                                <h4>Professional baristalar</h4>
+                                <p>Xalqaro sertifikatlangan</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✨</div>
+                            <div>
+                                <h4>Premium sifat</h4>
+                                <p>Har bir piyolada mukammallik</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>Espresso</span><span class="marquee-dot">◆</span>
+                <span>Cappuccino</span><span class="marquee-dot">◆</span>
+                <span>Latte</span><span class="marquee-dot">◆</span>
+                <span>Americano</span><span class="marquee-dot">◆</span>
+                <span>Mocha</span><span class="marquee-dot">◆</span>
+                <span>Flat White</span><span class="marquee-dot">◆</span>
+                <span>Cold Brew</span><span class="marquee-dot">◆</span>
+                <span>Macchiato</span><span class="marquee-dot">◆</span>
+                <span>Espresso</span><span class="marquee-dot">◆</span>
+                <span>Cappuccino</span><span class="marquee-dot">◆</span>
+                <span>Latte</span><span class="marquee-dot">◆</span>
+                <span>Americano</span><span class="marquee-dot">◆</span>
+                <span>Mocha</span><span class="marquee-dot">◆</span>
+                <span>Flat White</span><span class="marquee-dot">◆</span>
+                <span>Cold Brew</span><span class="marquee-dot">◆</span>
+                <span>Macchiato</span><span class="marquee-dot">◆</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag reveal-up">
+                    <span class="tag-dot"></span>
+                    Bizning menyu
+                </div>
+                <h2 class="section-title reveal-up">
+                    Tanlangan <span class="text-accent">ichimliklar</span>
+                </h2>
+                <p class="section-desc reveal-up">
+                    Har bir ichimlik — g'amxo'rlik bilan tayyorlangan san'at asari
+                </p>
+            </div>
+
+            <div class="menu-filter reveal-up">
+                <button class="filter-btn active" data-filter="all">Barchasi</button>
+                <button class="filter-btn" data-filter="hot">Issiq ichimliklar</button>
+                <button class="filter-btn" data-filter="cold">Sovuq ichimliklar</button>
+                <button class="filter-btn" data-filter="special">Maxsus</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Hot Drinks -->
+                <div class="menu-card reveal-up" data-category="hot">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefda?w=400&q=80" alt="Espresso" loading="lazy">
+                        <div class="card-badge">Mashhur</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Espresso</h3>
+                            <span class="card-price">18 000 <small>so'm</small></span>
+                        </div>
+                        <p class="card-desc">Klassik italyan espresso — kuchli va xushbo'y</p>
+                        <div class="card-tags">
+                            <span class="card-tag">Kuchli</span>
+                            <span class="card-tag">Klassik</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="hot" style="--delay: 0.1s">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&q=80" alt="Cappuccino" loading="lazy">
+                        <div class="card-badge badge-new">Yangi</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Cappuccino</h3>
+                            <span class="card-price">25 000 <small>so'm</small></span>
+                        </div>
+                        <p class="card-desc">Ko'pikli sut va espresso uyg'unligi</p>
+                        <div class="card-tags">
+                            <span class="card-tag">Sutli</span>
+                            <span class="card-tag">Ko'pikli</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="hot" style="--delay: 0.2s">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80" alt="Latte" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Latte</h3>
+                            <span class="card-price">28 000 <small>so'm</small></span>
+                        </div>
+                        <p class="card-desc">Yumshoq sut va espresso — latte art bilan</p>
+                        <div class="card-tags">
+                            <span class="card-tag">Yumshoq</span>
+                            <span class="card-tag">Latte Art</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="hot" style="--delay: 0.3s">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=400&q=80" alt="Mocha" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Mocha</h3>
+                            <span class="card-price">30 000 <small>so'm</small></span>
+                        </div>
+                        <p class="card-desc">Shokolad va espresso — mukammal uyg'unlik</p>
+                        <div class="card-tags">
+                            <span class="card-tag">Shokoladli</span>
+                            <span class="card-tag">Shirin</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cold Drinks -->
+                <div class="menu-card reveal-up" data-category="cold">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=400&q=80" alt="Iced Latte" loading="lazy">
+                        <div class="card-badge">Mashhur</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Iced Latte</h3>
+                            <span class="card-price">32 000 <small>so'm</small></span>
+                        </div>
+                        <p class="card-desc">Muzli latte — yozning eng yaxshi do'sti</p>
+                        <div class="card-tags">
+                            <span class="card-tag">Sovuq</span>
+                            <span class="card-tag">Serhosla</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="cold" style="--delay: 0.1s">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1592663527359-cf6642f54cff?w=400&q=80" alt="Cold Brew" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Cold Brew</h3>
+                            <span class="card-price">35 000 <small>so'm</small></span>
+                        </div>
+                        <p class="card-desc">24 soat sovuq suv bilan demlangan kofe</p>
+                        <div class="card-tags">
+                            <span class="card-tag">Sovuq</span>
+                            <span class="card-tag">Kuchli</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="cold" style="--delay: 0.2s">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1553909489-cd47e0907980?w=400&q=80" alt="Frappe" loading="lazy">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Frappe</h3>
+                            <span class="card-price">33 000 <small>so'm</small></span>
+                        </div>
+                        <p class="card-desc">Muzli kofe kokteyli — shirin va serhosla</p>
+                        <div class="card-tags">
+                            <span class="card-tag">Kokteyl</span>
+                            <span class="card-tag">Muzli</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special -->
+                <div class="menu-card reveal-up" data-category="special">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=400&q=80" alt="Qahvahona Maxsus" loading="lazy">
+                        <div class="card-badge badge-special">Maxsus</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Qahvahona Maxsus</h3>
+                            <span class="card-price">38 000 <small>so'm</small></span>
+                        </div>
+                        <p class="card-desc">Bizning imzo ichimligimiz — sir retsept</p>
+                        <div class="card-tags">
+                            <span class="card-tag">Ekskluziv</span>
+                            <span class="card-tag">Imzo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-card reveal-up" data-category="special" style="--delay: 0.1s">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?w=400&q=80" alt="Lavanda Latte" loading="lazy">
+                        <div class="card-badge badge-new">Yangi</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3>Lavanda Latte</h3>
+                            <span class="card-price">36 000 <small>so'm</small></span>
+                        </div>
+                        <p class="card-desc">Lavanda sirop bilan tayyorlangan nozik latte</p>
+                        <div class="card-tags">
+                            <span class="card-tag">Gul</span>
+                            <span class="card-tag">Nozik</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag reveal-up">
+                    <span class="tag-dot"></span>
+                    Muhit
+                </div>
+                <h2 class="section-title reveal-up">
+                    Bizning <span class="text-accent">atmosfera</span>
+                </h2>
+                <p class="section-desc reveal-up">
+                    Qahvahona — dam olish, ilhom olish va bahramand bo'lish joyi
+                </p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-lg reveal-scale">
+                    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&q=80" alt="Kofe do'koni ichkarisi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Qulay muhit</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-scale" style="--delay: 0.1s">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&q=80" alt="Kofe piyolasi" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Latte Art</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-scale" style="--delay: 0.2s">
+                    <img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?w=600&q=80" alt="Pechenye" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Yangi pishiriqlar</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-scale" style="--delay: 0.3s">
+                    <img src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=600&q=80" alt="Kofe donalari" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Tanlangan donalar</span>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-wide reveal-scale" style="--delay: 0.4s">
+                    <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=800&q=80" alt="Kofe tayyorlash" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Professional tayyorlash</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag reveal-up">
+                    <span class="tag-dot"></span>
+                    Fikrlar
+                </div>
+                <h2 class="section-title reveal-up">
+                    Mijozlarimiz <span class="text-accent">nima deydi</span>
+                </h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal-up">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Toshkentdagi eng yaxshi kofe! Har kuni ertalab shu yerga kelaman. Cappuccino — ajoyib!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div>
+                            <span class="author-name">Aziz Karimov</span>
+                            <span class="author-role">Doimiy mijoz</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up" style="--delay: 0.1s">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Muhit juda qulay, kofe esa — mukammal. Do'stlarimni ham olib kelaman. Tavsiya qilaman!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div>
+                            <span class="author-name">Malika Rahimova</span>
+                            <span class="author-role">Blogger</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal-up" style="--delay: 0.2s">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Cold Brew — bu yerning maxsus ichimliklaridan. Yozda juda yaxshi tetiklantiradi!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">J</div>
+                        <div>
+                            <span class="author-name">Jasur Toshmatov</span>
+                            <span class="author-role">IT mutaxassis</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="section-tag reveal-up">
+                        <span class="tag-dot"></span>
+                        Aloqa
+                    </div>
+                    <h2 class="section-title reveal-up">
+                        Bizga <span class="text-accent">tashrif buyuring</span>
+                    </h2>
+                    <p class="contact-desc reveal-up">
+                        Sizni kutib qolamiz! Yangi ta'mlarni kashf eting va eng yaxshi kofe tajribasidan bahramand bo'ling.
+                    </p>
+                    <div class="contact-details reveal-up">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Manzil</h4>
+                                <p>Toshkent sh., Amir Temur ko'chasi, 45-uy</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Telefon</h4>
+                                <p>+998 90 123 45 67</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🕐</div>
+                            <div>
+                                <h4>Ish vaqti</h4>
+                                <p>Dushanba — Yakshanba: 07:00 — 23:00</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@qahvahona.uz</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links reveal-up">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Telegram">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper reveal-right">
+                    <form class="contact-form" id="contact-form">
+                        <h3 class="form-title">Xabar yuboring</h3>
+                        <div class="form-group">
+                            <input type="text" id="name" class="form-input" placeholder=" " required>
+                            <label for="name" class="form-label">Ismingiz</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" class="form-input" placeholder=" " required>
+                            <label for="phone" class="form-label">Telefon raqamingiz</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" class="form-input form-textarea" placeholder=" " rows="4"></textarea>
+                            <label for="message" class="form-label">Xabaringiz</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                            <span>Yuborish</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo">
+                        <span class="logo-icon">☕</span>
+                        <span class="logo-text">Qahvahona</span>
+                    </a>
+                    <p class="footer-desc">Har bir tomchi — his, har bir piyola — tarix. Eng yaxshi kofe tajribasi.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Sahifalar</h4>
+                    <a href="#hero">Bosh sahifa</a>
+                    <a href="#about">Biz haqimizda</a>
+                    <a href="#menu">Menyu</a>
+                    <a href="#gallery">Galereya</a>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Aloqa</h4>
+                    <a href="tel:+998901234567">+998 90 123 45 67</a>
+                    <a href="mailto:info@qahvahona.uz">info@qahvahona.uz</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Telegram</a>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Ish vaqti</h4>
+                    <p>Dush — Juma: 07:00 — 23:00</p>
+                    <p>Shanba — Yak: 08:00 — 00:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Qahvahona. Barcha huquqlar himoyalangan.</p>
+                <p class="footer-love">♥ bilan Toshkentda yaratilgan</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
